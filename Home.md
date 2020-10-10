@@ -62,9 +62,8 @@ response
 ```
 
 ```
-PATCH /api/diary
+PATCH /api/diary/:diaryId
 {
-  id: number
   weather?: string 
   content?: string
   emotion?: 'angry' | 'sad' | 'tired' | 'flustered' | 'happy' | 'love' | 'joy'
