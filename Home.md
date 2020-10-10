@@ -80,7 +80,7 @@ PATCH /api/diary/:diaryId
 ```
 POST /api/diary
 {
-  id: number
+  diaryId: number
   image: file
 }
 
