@@ -1,7 +1,7 @@
 ```
 POST /api/auth/signup
 {
-  userId: string
+  username: string
   password: string
 }
 ```
@@ -9,7 +9,7 @@ POST /api/auth/signup
 ```
 POST /api/auth/login
 {
-  userId: string
+  username: string
   password: string
 }
 ```
