@@ -19,7 +19,7 @@ POST /api/auth/isLoggedIn
 ```
 
 ```
-GET /api/diaries
+GET /api/diary/diaries
 
 response
 [
